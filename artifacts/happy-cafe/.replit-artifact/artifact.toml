@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Happy Cafe"
+version = "1.0.0"
+id = "artifacts/happy-cafe"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20941
+
+[services.development]
+run = "pnpm --filter @workspace/happy-cafe run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/happy-cafe", "run", "build" ]
+publicDir = "artifacts/happy-cafe/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20941"
+BASE_PATH = "/"

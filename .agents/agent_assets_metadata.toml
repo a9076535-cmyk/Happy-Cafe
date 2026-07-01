@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "sp3SS07USmST_Lhvss4mi"
+uri = "file://artifacts/happy-cafe/src/assets/images/espresso.png"
+type = "image"
+title = "Espresso shot in small cup"
+
+[[generated]]
+id = "QB3mWlh10Ey0OdDXrwkBz"
+uri = "file://artifacts/happy-cafe/src/assets/images/americano.png"
+type = "image"
+title = "Americano coffee in mug"
+
+[[generated]]
+id = "Pm_jGuqHp2AuRVjngTmFX"
+uri = "file://artifacts/happy-cafe/src/assets/images/cappuccino.png"
+type = "image"
+title = "Cappuccino with latte art"
+
+[[generated]]
+id = "EO3J7KQeU7qUwtWGUdGuD"
+uri = "file://artifacts/happy-cafe/src/assets/images/latte.png"
+type = "image"
+title = "Cafe Latte in glass"
+
+[[generated]]
+id = "EAZZuhrgzOY-qMXxymkc8"
+uri = "file://artifacts/happy-cafe/src/assets/images/macchiato.png"
+type = "image"
+title = "Caramel Macchiato in cup"
+
+[[generated]]
+id = "0AWsLeu6-_pCOaX3AyHoU"
+uri = "file://artifacts/happy-cafe/src/assets/images/mocha.png"
+type = "image"
+title = "Chocolate Mocha with whipped cream"
+
+[[generated]]
+id = "WgzpPnTLJhKmtMtZie8BO"
+uri = "file://artifacts/happy-cafe/src/assets/images/flat-white.png"
+type = "image"
+title = "Flat White coffee"
+
+[[generated]]
+id = "548WRmy0ShmpWIOrxnu_y"
+uri = "file://artifacts/happy-cafe/src/assets/images/cold-brew.png"
+type = "image"
+title = "Cold Brew over ice"
+
+[[generated]]
+id = "hpjddlrQwoKwEaH6IQ_If"
+uri = "file://artifacts/happy-cafe/src/assets/images/iced-latte.png"
+type = "image"
+title = "Iced Latte swirling milk"
+
+[[generated]]
+id = "EeoYZnE49CyCX6XOFlG1Q"
+uri = "file://artifacts/happy-cafe/src/assets/images/affogato.png"
+type = "image"
+title = "Affogato dessert coffee"
