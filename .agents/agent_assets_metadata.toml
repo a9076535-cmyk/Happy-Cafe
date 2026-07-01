@@ -60,3 +60,27 @@ id = "EeoYZnE49CyCX6XOFlG1Q"
 uri = "file://artifacts/happy-cafe/src/assets/images/affogato.png"
 type = "image"
 title = "Affogato dessert coffee"
+
+[[generated]]
+id = "JLHqIo7DQmEqZYxzDd_Uq"
+uri = "file://attached_assets/generated_images/professional_portrait_photo_of_5d6d.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "ugUc03PGeInocKctf3Uhd"
+uri = "file://attached_assets/generated_images/professional_portrait_photo_of_a9b1.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "_vbneJw8embyCvFkQ5IQf"
+uri = "file://attached_assets/generated_images/professional_portrait_photo_of_0b7f.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "TDR1tvuly6ezCuajS4iXb"
+uri = "file://attached_assets/generated_images/professional_portrait_photo_of_4293.png"
+type = "image"
+title = "generated_image"
